@@ -35,6 +35,12 @@ Semuanya bisa dimatikan satu-satu. Klik kanan notch, **Buka setelan**.
 
 File dan teks pergi langsung dari HP ke laptop lewat jaringan kamu sendiri, dalam keadaan tersandi. Nggak ada server, nggak perlu akun, nggak ada iklan, dan Snap nggak mengumpulkan data.
 
+Sekali sehari Snap di laptop nanya ke GitHub nomor versi terbarunya berapa, itu aja, nggak ada data kamu yang ikut. Kalau nggak mau, matikan di **Buka setelan**, **Umum**.
+
+## Kalau ada versi baru
+
+Mulai versi 1.1, Snap ngasih tahu di laptop dan di HP. Unduh lagi dua-duanya, terus pasang di atas yang lama. Nggak perlu dicopot dulu, setelan dan sambungannya tetap ada.
+
 ## HP sering putus sendiri?
 
 Beberapa merek suka mematikan aplikasi yang jalan di latar belakang. Di HP, buka Snap, **Setelan**, bagian **Sambungan**. Di situ ada panduan sesuai merek HP kamu. Saya baru nyoba langsung di Motorola, jadi kalau di merek lain langkahnya beda, tolong kabari lewat [Issues](https://github.com/rdhrhmtllah/snap/issues).
