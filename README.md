@@ -28,8 +28,15 @@ Windows bakal ngasih peringatan karena Snap belum punya tanda tangan digital. Kl
 - potong layar di HP, coret-coret, terus kirim ke laptop
 - baterai dan suhu HP, CPU dan RAM laptop, sama lagu yang lagi jalan kelihatan di notch
 - rak buat naruh file sementara
+- bisa dipakai bareng 2 HP dan beberapa laptop
 
 Semuanya bisa dimatikan satu-satu. Klik kanan notch, **Buka setelan**.
+
+## Punya lebih dari satu HP atau laptop?
+
+Mulai versi 1.3 bisa. Satu laptop buat 2 HP, satu HP buat 5 laptop. Di laptop klik tanda **+** di setelan, di HP ketuk **Tambah**, terus pindai kodenya kayak biasa.
+
+Yang lagi online ada tanda hijaunya. Pas ngirim tinggal pilih mau ke mana. Teks yang disalin cuma ikut ke perangkat pertama, sisanya bisa dinyalakan sendiri.
 
 ## Soal data
 
