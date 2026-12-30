@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Snap: kirim file dari HP ke laptop</title>
+<meta name="description" content="Kirim file, foto, dan teks antara HP Android dan laptop Windows, langsung dari notch di atas layar.">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="gambar/ikon.png">
+<meta property="og:title" content="Snap">
+<meta property="og:description" content="Kirim file, foto, dan teks antara HP Android dan laptop Windows.">
+<meta property="og:image" content="https://rdhrhmtllah.github.io/snap/gambar/terima.png">
+<style>
+*{box-sizing:border-box;margin:0}
+html{color-scheme:dark;-webkit-text-size-adjust:100%}
+body{background:#000;color:#f5f5f7;font:17px/1.55 system-ui,"Segoe UI",Roboto,sans-serif;text-wrap:pretty}
+main{max-width:720px;margin:0 auto;padding:28px 20px 72px}
+header{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:600}
+header img{width:36px;height:36px}
+h1{font-size:clamp(32px,8vw,52px);line-height:1.08;letter-spacing:-.02em;font-weight:600;margin:36px 0 14px;text-wrap:balance}
+h2{font-size:24px;line-height:1.25;font-weight:600;margin:56px 0 12px;text-wrap:balance}
+p{color:#b4b6be;max-width:60ch}
+a{color:#f5f5f7;text-underline-offset:3px}
+.unduh{display:grid;gap:10px;margin:26px 0 10px}
+.unduh a{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:10px 20px;border-radius:18px;text-decoration:none;font-weight:600;background:#26262a;color:#f5f5f7}
+.unduh a small{font-weight:400;font-size:14px;color:#b4b6be;text-align:right}
+.unduh a.utama{background:#f5f5f7;color:#0b0b0c}
+.unduh a.utama small{color:#4a4b52}
+.unduh a:hover{background:#36363b}.unduh a.utama:hover{background:#fff}
+a:focus-visible{outline:3px solid #7db2ff;outline-offset:3px}
+figure{margin:36px 0 0;border-radius:22px;overflow:hidden;background:#6a7a8c}
+figure img{display:block;width:100%;height:auto}
+ol{padding:0;list-style:none;counter-reset:n;margin-top:18px}
+li{counter-increment:n;position:relative;padding:16px 0 16px 48px;border-top:1px solid #222226;color:#b4b6be}
+li::before{content:counter(n);position:absolute;left:0;top:15px;width:30px;height:30px;border-radius:10px;background:#1c1c1f;color:#f5f5f7;display:grid;place-items:center;font-size:15px;font-weight:600}
+li b{display:block;color:#f5f5f7;font-weight:600}
+footer{margin-top:60px;padding-top:20px;border-top:1px solid #222226;font-size:15px}
+@media(min-width:620px){.unduh{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="gambar/ikon.png" alt="" width="36" height="36">Snap</header>
+<h1>Dari HP ke laptop, satu gerakan.</h1>
+<p>Kirim file, foto, dan teks antara HP Android dan laptop Windows. Kirimannya muncul di notch kecil di atas layar laptop, tinggal klik Terima.</p>
+
+<div class="unduh" id="unduh">
+<a class="utama" id="hp" href="https://github.com/rdhrhmtllah/snap/releases/latest/download/Snap.apk">Unduh untuk HP<small>Android 12 ke atas</small></a>
+<a id="laptop" href="https://github.com/rdhrhmtllah/snap/releases/latest/download/SnapSetup.exe">Unduh untuk laptop<small>Windows 11</small></a>
+</div>
+<p>Butuh dua-duanya. Gratis, tanpa akun, tanpa iklan.</p>
+
+<figure><img src="gambar/terima.png" width="1000" height="330" alt="Notch di laptop menampilkan foto dari HP dengan tombol Tolak dan Terima"></figure>
+
+<h2>Pasang di HP</h2>
+<ol>
+<li><b>Buka file yang baru diunduh</b>Kalau browser nanya soal file yang mungkin berbahaya, itu karena Snap belum ada di Play Store. Pilih tetap unduh.</li>
+<li><b>Izinkan pemasangan</b>Android minta izin sekali untuk browser yang kamu pakai. Nyalakan, lalu kembali dan ketuk Instal.</li>
+<li><b>Buka Snap, ketuk Pindai kode</b>Arahkan ke kode di laptop. HP dan laptop harus di Wi-Fi yang sama, atau laptop pakai hotspot HP.</li>
+</ol>
+
+<h2>Pasang di laptop</h2>
+<ol>
+<li><b>Jalankan SnapSetup.exe</b>Kalau muncul layar biru "Windows melindungi PC Anda", klik Info selengkapnya, lalu Tetap jalankan. Peringatan itu muncul karena Snap belum punya tanda tangan digital.</li>
+<li><b>Klik Pasang</b>Nggak perlu hak admin.</li>
+<li><b>Klik Tampilkan kode</b>Setelah dipindai dari HP, keduanya nyambung sendiri seterusnya.</li>
+</ol>
+
+<h2>Cara pakainya</h2>
+<p>Dari laptop, seret file ke notch atau klik notch lalu buka File dan Pilih file. Dari HP, pakai tombol Bagikan di aplikasi mana pun, lalu pilih Kirim ke laptop. Teks yang disalin di laptop ikut masuk ke clipboard HP. Kalau nggak mau, matikan di setelan.</p>
+<figure><img src="gambar/panel.png" width="1472" height="330" loading="lazy" alt="Panel notch menampilkan baterai HP, CPU dan RAM laptop, serta tombol File, Rak, dan Clipboard"></figure>
+
+<h2>Ke mana file saya pergi?</h2>
+<p>Langsung dari HP ke laptop lewat jaringan kamu sendiri, dalam keadaan tersandi. Nggak ada server di tengah, dan Snap nggak mengumpulkan data apa pun.</p>
+
+<footer><p>Ada masalah? <a href="https://github.com/rdhrhmtllah/snap/issues">Laporkan di GitHub</a>. Semua versi ada di <a href="https://github.com/rdhrhmtllah/snap/releases">halaman rilis</a>.</p></footer>
+</main>
+<script>
+// Di laptop, tombol laptop yang utama.
+if (!/Android/i.test(navigator.userAgent)) {
+  const hp = document.getElementById('hp'), laptop = document.getElementById('laptop');
+  hp.classList.remove('utama'); laptop.classList.add('utama'); hp.before(laptop);
+}
+</script>
+</body>
+</html>
